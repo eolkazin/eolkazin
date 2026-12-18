@@ -1,21 +1,21 @@
-<!-- HEADER -->
+<!-- CABEÇALHO -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:7c3aed&height=200&section=header&text=Lucas&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Backend%20Developer%20%7C%20Tech%20Enthusiast&descAlignY=58&descSize=18"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:7c3aed&height=200&section=header&text=Lucas&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Desenvolvedor%20Back-end%20%7C%20Apaixonado%20por%20tecnologia&descAlignY=58&descSize=18"/>
 
 </div>
 
-<!-- PROFILE -->
+<!-- PERFIL -->
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=eolkazin&color=7c3aed&style=for-the-badge&label=PROFILE+VIEWS"/>
-  <img src="https://img.shields.io/github/followers/eolkazin?style=for-the-badge&color=7c3aed&labelColor=0d1117&label=FOLLOWERS"/>
+  <img src="https://komarev.com/ghpvc/?username=eolkazin&color=7c3aed&style=for-the-badge&label=VISUALIZA%C3%87%C3%95ES"/>
+  <img src="https://img.shields.io/github/followers/eolkazin?style=for-the-badge&color=7c3aed&labelColor=0d1117&label=SEGUIDORES"/>
 </p>
 
 <br>
 
-<!-- TERMINAL -->
+<!-- SOBRE -->
 
 <table align="center">
 <tr>
@@ -26,17 +26,17 @@
 ```text
 Lucas Guerra
 
-Backend Developer
-Tech Enthusiast
-Belo Horizonte, Brazil
+Desenvolvedor Back-end
+Apaixonado por tecnologia
+Belo Horizonte, Brasil
 ```
 
-### `> about_me`
+### `> sobre_mim`
 
-* 🎓 Studying **Analysis and Systems Development (ADS)**
-* 🌱 Focused on **Backend Development**
-* 💡 Curious and always learning
-* 🤝 Open to collaboration and new opportunities
+* 🎓 Cursando **Análise e Desenvolvimento de Sistemas (ADS)**
+* 🌱 Foco em **desenvolvimento back-end**
+* 💡 Curioso e sempre aprendendo
+* 🤝 Aberto a colaborações e novas oportunidades
 
 </td>
 
@@ -50,9 +50,9 @@ Belo Horizonte, Brazil
 
 <br>
 
-<!-- TECH STACK -->
+<!-- TECNOLOGIAS -->
 
-<h2 align="center">⚡ Tech Stack</h2>
+<h2 align="center">⚡ Tecnologias</h2>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=cs,dotnet,angular,react,git&theme=dark" />
@@ -75,9 +75,21 @@ Belo Horizonte, Brazil
 
 <br>
 
+<!-- PROJETOS -->
+
+<h2 align="center">🚀 Projetos em destaque</h2>
+
+<p align="center">
+  <a href="https://github.com/eolkazin/BibliotecaApi">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=eolkazin&repo=BibliotecaApi&theme=radical&hide_border=true" />
+  </a>
+</p>
+
+<br>
+
 <!-- GITHUB -->
 
-<h2 align="center">📊 GitHub Analytics</h2>
+<h2 align="center">📊 Estatísticas do GitHub</h2>
 
 <p align="center">
   <img
@@ -92,14 +104,14 @@ Belo Horizonte, Brazil
 
 <br>
 
-<!-- FOOTER -->
+<!-- RODAPÉ -->
 
 <div align="center">
 
 ```text
 ┌──────────────────────────────────────────────┐
 │                                              │
-│        Building • Learning • Evolving        │
+│     Construindo • Aprendendo • Evoluindo     │
 │                                              │
 └──────────────────────────────────────────────┘
 ```
